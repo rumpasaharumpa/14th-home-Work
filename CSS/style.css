@@ -1,0 +1,79 @@
+/* all common css start */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul, ol{
+    list-style-type: none;
+}
+/* all common css end */
+/* header part start */
+#headerPart{
+    padding: 100px 0;
+    margin: 0 auto;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.logo img{
+   padding: 35px 121px;
+}
+.menu ul{
+    display: flex;
+    gap: 45px;
+}
+.menu ul li{
+        font-family: "Poppins", sans-serif;
+        font-size: 22px ;
+}
+.buttonBox button{
+    color: white;
+    background: #5E3BEE;
+    padding: 35px 115px ;
+    border-radius: 50px;
+    border: none;
+}
+/* header part end */
+/* banner part start */
+#bannerPart{
+   background: #F9F9FC; 
+   padding: 747px 1440px;
+}
+.banner{
+    display: flex;
+    align-items: center;
+}
+.bannerText p{
+    color: #5E3BEE ;
+    font-size: 16px;
+    padding: 30px 0;
+}
+.bannerText h1{
+    width: 479px;
+    height: 326px;
+    font-size: 60px;
+    font-weight: 700;
+}
+.buttonFlex{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+.buttonFirst button{
+    color: white;
+    padding: 21px 97px;
+    background: #5E3BEE;
+    border-radius: 50px;
+    border: none;
+}
+.buttonSecond button{
+    border: none;
+}
+.bannerImg img{
+    padding: 400px 500px;
+}
+/* banner part end */
